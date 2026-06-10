@@ -1,2 +1,2 @@
 grpcio-testing==1.41.1
-pytest==7.2.0
+pytest==9.0.3
